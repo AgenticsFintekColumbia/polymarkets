@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  app:
+    platform: linux/amd64   # 👈 Put platform here (NOT inside build)
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: polymarkets:latest
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+    command: streamlit run app.py --server.address=0.0.0.0 --server.port=8501

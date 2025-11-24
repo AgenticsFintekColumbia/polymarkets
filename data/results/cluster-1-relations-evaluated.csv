@@ -1,0 +1,1 @@
+question_i,question_j,is_same_outcome,confidence_score,rationale,condition_id_i,condition_id_j,market_start_time_i,market_start_time_j,market_end_time_i,market_end_time_j,resolved_on_timestamp_i,resolved_on_timestamp_j,outcome_i,outcome_j,ground_truth,is_correct

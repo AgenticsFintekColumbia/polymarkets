@@ -1,0 +1,7 @@
+streamlit
+agentics-py
+pandas
+numpy
+plotly
+crewai[google-genai]
+litellm
